@@ -1,27 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Employee Management System</title>
-    <!-- Link to external CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navigation bar -->
-    <nav>
-    <a href="index.html">Home</a>
-    <a href="new-contact.html">New Contact</a>
-    <a href="view-contacts.html">View All Contacts</a>
+<nav>
+    <h2>EMS</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="new-contact.html">New Contact</a>
+        <a href="view-contacts.html">View Contacts</a>
+    </div>
 </nav>
 
-    <!-- Main content -->
-    <div class="container">
-        <h1>Employee Management System</h1>
-        <p>Welcome! This system helps you manage your employees efficiently. 
-           You can add, view, and update employee information all in one place.</p>
-    </div>
+<div class="container">
+    <img src="images/logo.png.jpg" class="logo">
 
+    <h1>Employee Management System</h1>
+    <p>Welcome! This system helps you manage employee contact information easily.</p>
+
+    <button onclick="goToPage('new-contact.html')">Add New Employee</button>
+    <button onclick="goToPage('view-contacts.html')">View Employees</button>
+</div>
+
+<script src="main.js"></script>
 </body>
 </html>

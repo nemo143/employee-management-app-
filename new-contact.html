@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>New Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>EMS</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="new-contact.html">New Contact</a>
+        <a href="view-contacts.html">View Contacts</a>
+    </div>
+</nav>
+
+<div class="container">
+    <h2>Add New Employee</h2>
+
+    <form onsubmit="saveContact(event)">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="text" id="phone" placeholder="Phone Number" required>
+        <input type="text" id="department" placeholder="Department" required>
+        <input type="text" id="position" placeholder="Position" required>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
